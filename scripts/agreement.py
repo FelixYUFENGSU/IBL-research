@@ -7,6 +7,7 @@ Chance level: airflow circularly shifted by 20 random amounts (>= 30 s) and
 compared with thermistor; the 95th percentile of those PLVs is the threshold.
 Negative control: EKG-airflow PLV (is airflow dominated by the heartbeat?).
 Read-only: never writes into data/.
+Limitation: chance95 comes from shifted airflow vs thermistor and is reused for the LFP pairs; each pair strictly has its own chance level.
 """
 import json
 from pathlib import Path
@@ -77,6 +78,8 @@ for alf in sorted(DATA.glob("M*/*/alf")):
         "af_lfp": np.median(sliding_plv(af, lfp)),
         "chance95": chance95,
         "frac_th_af": np.mean(plv_th_af > chance95),   # fraction of windows above chance
+        "frac_th_lfp": np.mean(sliding_plv(th, lfp) > chance95),
+        "frac_af_lfp": np.mean(sliding_plv(af, lfp) > chance95),
         "ekg_af": np.median(sliding_plv(ekg, af)),     # negative control: should be low
     })
     print(f"done {subject} {session}")
@@ -90,6 +93,8 @@ df["all_above_chance"] = df[pairs].min(axis=1) > df["chance95"]
 df["ranking_holds"] = (df["th_af"] > df["th_lfp"]) & (df["th_lfp"] > df["af_lfp"])
 print(f"\nPrediction 1 (all pairs above chance): {df['all_above_chance'].sum()}/{len(df)} sessions")
 print(f"Prediction 2 (ranking holds):          {df['ranking_holds'].sum()}/{len(df)} sessions")
+print("Prediction 1 (fair test): fraction of windows above chance95 (~0.05 expected by luck)")
+print(df[["subject", "session", "frac_th_af", "frac_th_lfp", "frac_af_lfp"]].to_string(index=False))
 print("Prediction 3 (median PLV by LFP processing):")
 print(df.groupby("lfp_reref")[["th_lfp", "af_lfp"]].median().round(2).to_string())
 print(f"Prediction 4 (EKG-airflow near chance): "
