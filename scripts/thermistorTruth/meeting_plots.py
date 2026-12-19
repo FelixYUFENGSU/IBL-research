@@ -6,7 +6,7 @@ matplotlib.use("Agg")  # save to file, no GUI window
 import matplotlib.pyplot as plt
 import pandas as pd
 
-RESULTS = Path(__file__).resolve().parents[1] / "results"
+RESULTS = Path(__file__).resolve().parents[2] / "results"
 OUT = RESULTS / "figures"
 
 plt.rcParams.update({"axes.titlesize": 16, "axes.labelsize": 14, "xtick.labelsize": 12,

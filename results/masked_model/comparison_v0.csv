@@ -1,0 +1,145 @@
+target,recording,noise_type,model,n_samples,median_abs_err_deg,plv
+thermistor,ALL,all,baseline (fixed lag),937565,41.3,0.516
+thermistor,ALL,calm,baseline (fixed lag),764706,40.0,0.553
+thermistor,ALL,near_pause,baseline (fixed lag),58412,42.0,0.442
+thermistor,ALL,artifact,baseline (fixed lag),114447,51.1,0.347
+thermistor,M3/2026-07-22_15-13-00_000,all,baseline (fixed lag),710073,44.6,0.479
+thermistor,M3/2026-07-22_15-13-00_000,calm,baseline (fixed lag),566618,43.5,0.519
+thermistor,M3/2026-07-22_15-13-00_000,near_pause,baseline (fixed lag),50455,44.1,0.415
+thermistor,M3/2026-07-22_15-13-00_000,artifact,baseline (fixed lag),93000,52.5,0.333
+thermistor,M6/2026-08-05_16-44-36_000,all,baseline (fixed lag),227492,34.0,0.631
+thermistor,M6/2026-08-05_16-44-36_000,calm,baseline (fixed lag),198088,33.2,0.656
+thermistor,M6/2026-08-05_16-44-36_000,near_pause,baseline (fixed lag),7957,32.2,0.629
+thermistor,M6/2026-08-05_16-44-36_000,artifact,baseline (fixed lag),21447,45.7,0.411
+airflow,ALL,all,baseline (fixed lag),1182008,64.0,0.325
+airflow,ALL,calm,baseline (fixed lag),1066401,64.0,0.337
+airflow,ALL,near_pause,baseline (fixed lag),87884,64.4,0.244
+airflow,ALL,artifact,baseline (fixed lag),27723,59.2,0.295
+airflow,M3/2026-07-22_15-13-00_000,all,baseline (fixed lag),851141,66.0,0.399
+airflow,M3/2026-07-22_15-13-00_000,calm,baseline (fixed lag),754942,66.1,0.425
+airflow,M3/2026-07-22_15-13-00_000,near_pause,baseline (fixed lag),77090,66.1,0.231
+airflow,M3/2026-07-22_15-13-00_000,artifact,baseline (fixed lag),19109,60.9,0.288
+airflow,M6/2026-08-05_16-44-36_000,all,baseline (fixed lag),330867,58.6,0.333
+airflow,M6/2026-08-05_16-44-36_000,calm,baseline (fixed lag),311459,58.8,0.33
+airflow,M6/2026-08-05_16-44-36_000,near_pause,baseline (fixed lag),10794,53.2,0.418
+airflow,M6/2026-08-05_16-44-36_000,artifact,baseline (fixed lag),8614,55.8,0.333
+lfp,ALL,all,baseline (fixed lag),1231949,68.4,0.204
+lfp,ALL,calm,baseline (fixed lag),998689,65.8,0.231
+lfp,ALL,near_pause,baseline (fixed lag),56648,80.4,0.088
+lfp,ALL,artifact,baseline (fixed lag),176612,80.6,0.087
+lfp,M3/2026-07-22_15-13-00_000,all,baseline (fixed lag),889927,69.2,0.223
+lfp,M3/2026-07-22_15-13-00_000,calm,baseline (fixed lag),706113,66.4,0.26
+lfp,M3/2026-07-22_15-13-00_000,near_pause,baseline (fixed lag),48799,81.8,0.087
+lfp,M3/2026-07-22_15-13-00_000,artifact,baseline (fixed lag),135015,81.0,0.083
+lfp,M6/2026-08-05_16-44-36_000,all,baseline (fixed lag),342022,66.2,0.344
+lfp,M6/2026-08-05_16-44-36_000,calm,baseline (fixed lag),292576,64.5,0.372
+lfp,M6/2026-08-05_16-44-36_000,near_pause,baseline (fixed lag),7849,72.6,0.322
+lfp,M6/2026-08-05_16-44-36_000,artifact,baseline (fixed lag),41597,78.9,0.153
+thermistor,ALL,all,chance,937565,89.8,0.005
+thermistor,ALL,calm,chance,764706,89.7,0.006
+thermistor,ALL,near_pause,chance,58412,89.6,0.014
+thermistor,ALL,artifact,chance,114447,89.7,0.011
+thermistor,M3/2026-07-22_15-13-00_000,all,chance,710073,89.7,0.006
+thermistor,M3/2026-07-22_15-13-00_000,calm,chance,566618,90.0,0.008
+thermistor,M3/2026-07-22_15-13-00_000,near_pause,chance,50455,90.9,0.016
+thermistor,M3/2026-07-22_15-13-00_000,artifact,chance,93000,89.0,0.013
+thermistor,M6/2026-08-05_16-44-36_000,all,chance,227492,89.3,0.009
+thermistor,M6/2026-08-05_16-44-36_000,calm,chance,198088,89.5,0.013
+thermistor,M6/2026-08-05_16-44-36_000,near_pause,chance,7957,89.9,0.044
+thermistor,M6/2026-08-05_16-44-36_000,artifact,chance,21447,89.9,0.028
+airflow,ALL,all,chance,1182008,90.0,0.009
+airflow,ALL,calm,chance,1066401,90.1,0.009
+airflow,ALL,near_pause,chance,87884,90.3,0.013
+airflow,ALL,artifact,chance,27723,90.6,0.021
+airflow,M3/2026-07-22_15-13-00_000,all,chance,851141,90.6,0.01
+airflow,M3/2026-07-22_15-13-00_000,calm,chance,754942,90.5,0.01
+airflow,M3/2026-07-22_15-13-00_000,near_pause,chance,77090,90.2,0.014
+airflow,M3/2026-07-22_15-13-00_000,artifact,chance,19109,91.4,0.026
+airflow,M6/2026-08-05_16-44-36_000,all,chance,330867,89.1,0.014
+airflow,M6/2026-08-05_16-44-36_000,calm,chance,311459,89.0,0.015
+airflow,M6/2026-08-05_16-44-36_000,near_pause,chance,10794,89.7,0.038
+airflow,M6/2026-08-05_16-44-36_000,artifact,chance,8614,90.2,0.041
+lfp,ALL,all,chance,1231949,89.9,0.007
+lfp,ALL,calm,chance,998689,89.7,0.008
+lfp,ALL,near_pause,chance,56648,89.7,0.016
+lfp,ALL,artifact,chance,176612,90.3,0.009
+lfp,M3/2026-07-22_15-13-00_000,all,chance,889927,90.0,0.006
+lfp,M3/2026-07-22_15-13-00_000,calm,chance,706113,89.7,0.006
+lfp,M3/2026-07-22_15-13-00_000,near_pause,chance,48799,89.4,0.015
+lfp,M3/2026-07-22_15-13-00_000,artifact,chance,135015,90.2,0.008
+lfp,M6/2026-08-05_16-44-36_000,all,chance,342022,89.9,0.012
+lfp,M6/2026-08-05_16-44-36_000,calm,chance,292576,89.9,0.011
+lfp,M6/2026-08-05_16-44-36_000,near_pause,chance,7849,91.0,0.039
+lfp,M6/2026-08-05_16-44-36_000,artifact,chance,41597,89.9,0.016
+thermistor,ALL,all,rate baseline,937565,41.3,0.51
+thermistor,ALL,calm,rate baseline,764706,40.1,0.547
+thermistor,ALL,near_pause,rate baseline,58412,42.1,0.44
+thermistor,ALL,artifact,rate baseline,114447,51.3,0.342
+thermistor,M3/2026-07-22_15-13-00_000,all,rate baseline,710073,45.0,0.474
+thermistor,M3/2026-07-22_15-13-00_000,calm,rate baseline,566618,44.0,0.513
+thermistor,M3/2026-07-22_15-13-00_000,near_pause,rate baseline,50455,44.3,0.413
+thermistor,M3/2026-07-22_15-13-00_000,artifact,rate baseline,93000,52.7,0.329
+thermistor,M6/2026-08-05_16-44-36_000,all,rate baseline,227492,33.2,0.626
+thermistor,M6/2026-08-05_16-44-36_000,calm,rate baseline,198088,32.4,0.651
+thermistor,M6/2026-08-05_16-44-36_000,near_pause,rate baseline,7957,31.9,0.626
+thermistor,M6/2026-08-05_16-44-36_000,artifact,rate baseline,21447,45.8,0.405
+airflow,ALL,all,rate baseline,1182008,61.7,0.337
+airflow,ALL,calm,rate baseline,1066401,61.7,0.348
+airflow,ALL,near_pause,rate baseline,87884,63.0,0.255
+airflow,ALL,artifact,rate baseline,27723,58.3,0.304
+airflow,M3/2026-07-22_15-13-00_000,all,rate baseline,851141,63.1,0.403
+airflow,M3/2026-07-22_15-13-00_000,calm,rate baseline,754942,63.1,0.427
+airflow,M3/2026-07-22_15-13-00_000,near_pause,rate baseline,77090,64.5,0.244
+airflow,M3/2026-07-22_15-13-00_000,artifact,rate baseline,19109,59.6,0.298
+airflow,M6/2026-08-05_16-44-36_000,all,rate baseline,330867,58.1,0.331
+airflow,M6/2026-08-05_16-44-36_000,calm,rate baseline,311459,58.4,0.328
+airflow,M6/2026-08-05_16-44-36_000,near_pause,rate baseline,10794,53.7,0.413
+airflow,M6/2026-08-05_16-44-36_000,artifact,rate baseline,8614,55.9,0.336
+lfp,ALL,all,rate baseline,1231949,64.4,0.246
+lfp,ALL,calm,rate baseline,998689,62.7,0.267
+lfp,ALL,near_pause,rate baseline,56648,72.0,0.163
+lfp,ALL,artifact,rate baseline,176612,72.8,0.161
+lfp,M3/2026-07-22_15-13-00_000,all,rate baseline,889927,65.8,0.252
+lfp,M3/2026-07-22_15-13-00_000,calm,rate baseline,706113,64.1,0.283
+lfp,M3/2026-07-22_15-13-00_000,near_pause,rate baseline,48799,72.5,0.159
+lfp,M3/2026-07-22_15-13-00_000,artifact,rate baseline,135015,73.4,0.152
+lfp,M6/2026-08-05_16-44-36_000,all,rate baseline,342022,60.9,0.359
+lfp,M6/2026-08-05_16-44-36_000,calm,rate baseline,292576,59.4,0.383
+lfp,M6/2026-08-05_16-44-36_000,near_pause,rate baseline,7849,69.5,0.324
+lfp,M6/2026-08-05_16-44-36_000,artifact,rate baseline,41597,71.1,0.201
+thermistor,ALL,all,transformer v0,937565,38.6,0.778
+thermistor,ALL,calm,transformer v0,764706,40.0,0.81
+thermistor,ALL,near_pause,transformer v0,58412,28.8,0.705
+thermistor,ALL,artifact,transformer v0,114447,31.8,0.651
+thermistor,M3/2026-07-22_15-13-00_000,all,transformer v0,710073,44.6,0.783
+thermistor,M3/2026-07-22_15-13-00_000,calm,transformer v0,566618,46.5,0.826
+thermistor,M3/2026-07-22_15-13-00_000,near_pause,transformer v0,50455,30.8,0.692
+thermistor,M3/2026-07-22_15-13-00_000,artifact,transformer v0,93000,33.4,0.644
+thermistor,M6/2026-08-05_16-44-36_000,all,transformer v0,227492,21.2,0.822
+thermistor,M6/2026-08-05_16-44-36_000,calm,transformer v0,198088,20.8,0.838
+thermistor,M6/2026-08-05_16-44-36_000,near_pause,transformer v0,7957,20.7,0.796
+thermistor,M6/2026-08-05_16-44-36_000,artifact,transformer v0,21447,25.9,0.688
+airflow,ALL,all,transformer v0,1182008,29.1,0.664
+airflow,ALL,calm,transformer v0,1066401,29.2,0.668
+airflow,ALL,near_pause,transformer v0,87884,27.8,0.651
+airflow,ALL,artifact,transformer v0,27723,29.3,0.612
+airflow,M3/2026-07-22_15-13-00_000,all,transformer v0,851141,27.7,0.701
+airflow,M3/2026-07-22_15-13-00_000,calm,transformer v0,754942,27.7,0.711
+airflow,M3/2026-07-22_15-13-00_000,near_pause,transformer v0,77090,28.1,0.649
+airflow,M3/2026-07-22_15-13-00_000,artifact,transformer v0,19109,28.2,0.633
+airflow,M6/2026-08-05_16-44-36_000,all,transformer v0,330867,33.5,0.571
+airflow,M6/2026-08-05_16-44-36_000,calm,transformer v0,311459,33.8,0.568
+airflow,M6/2026-08-05_16-44-36_000,near_pause,transformer v0,10794,25.7,0.665
+airflow,M6/2026-08-05_16-44-36_000,artifact,transformer v0,8614,32.3,0.567
+lfp,ALL,all,transformer v0,1231949,25.7,0.64
+lfp,ALL,calm,transformer v0,998689,25.9,0.633
+lfp,ALL,near_pause,transformer v0,56648,21.9,0.723
+lfp,ALL,artifact,transformer v0,176612,26.3,0.648
+lfp,M3/2026-07-22_15-13-00_000,all,transformer v0,889927,30.9,0.579
+lfp,M3/2026-07-22_15-13-00_000,calm,transformer v0,706113,32.6,0.558
+lfp,M3/2026-07-22_15-13-00_000,near_pause,transformer v0,48799,22.3,0.718
+lfp,M3/2026-07-22_15-13-00_000,artifact,transformer v0,135015,27.0,0.639
+lfp,M6/2026-08-05_16-44-36_000,all,transformer v0,342022,17.4,0.812
+lfp,M6/2026-08-05_16-44-36_000,calm,transformer v0,292576,16.6,0.831
+lfp,M6/2026-08-05_16-44-36_000,near_pause,transformer v0,7849,19.9,0.761
+lfp,M6/2026-08-05_16-44-36_000,artifact,transformer v0,41597,24.3,0.688

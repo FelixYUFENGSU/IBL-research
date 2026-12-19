@@ -1,6 +1,6 @@
 """Write results/viewer_chunks/ (per-event 250 Hz JSON + index.json) and the viewer/video/ symlinks.
 
-Usage: uv run python scripts/export_viewer_chunks.py [--sessions S ...]   (run run_drop_events.py first)
+Usage: uv run python scripts/thermistorTruth/export_viewer_chunks.py [--sessions S ...]   (run run_drop_events.py first)
 """
 import argparse
 import time

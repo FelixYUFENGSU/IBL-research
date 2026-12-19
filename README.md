@@ -11,6 +11,6 @@ See [docs/setup.md](docs/setup.md).
 - `data/` — raw/processed session data (not synced to source control)
 - `docs/` — setup notes and research notes ([docs/notes.md](docs/notes.md))
 - `results/` — generated figures and tables (not synced to source control)
-- `scripts/` — notebooks and standalone scripts
+- `scripts/thermistorTruth/` — thermistor-as-reference notebooks and standalone scripts
 - `src/ibl/` — reusable Python modules
 - `tests/` — tests for `src/ibl`

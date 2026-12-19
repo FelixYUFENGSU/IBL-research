@@ -1,11 +1,11 @@
-"""Signal helpers. The first group is moved unchanged from scripts/m1Session.py; the rest is new."""
+"""Signal helpers. The first group is moved unchanged from scripts/thermistorTruth/m1Session.py; the rest is new."""
 import numpy as np
 from scipy import fft as sfft, signal
 from scipy.ndimage import uniform_filter1d
 
 from .config import FS
 
-# ---- moved unchanged from scripts/m1Session.py -------------------------------------------------
+# ---- moved unchanged from scripts/thermistorTruth/m1Session.py -------------------------------------------------
 zscore = lambda x: (x - x.mean()) / x.std()
 smooth = lambda x, win_s: uniform_filter1d(x, int(win_s * FS), mode="constant")
 

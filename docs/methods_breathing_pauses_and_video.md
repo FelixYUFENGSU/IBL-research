@@ -4,7 +4,7 @@ Mouse M1, IBL Phase 1 respiration + video project (Cavelli Lab).
 
 This document describes what was done to the data, why, and what came out. Code is background: each
 step names the file and function that does it. Every number comes from the code, the notebook text
-(`scripts/breathingPause.py`, cited as "NB §n"), `docs/decisions.md`, or `results/`. Counts in section 9
+(`scripts/thermistorTruth/breathingPause.py`, cited as "NB §n"), `docs/decisions.md`, or `results/`. Counts in section 9
 were computed with a short read-only script from `results/drop_events/drop_events.csv`. Where a value is
 recorded nowhere, it says "not recorded". Disagreements between sources are listed in section 16.
 
@@ -354,7 +354,7 @@ before interpreting them.
   `config.VIDEO_FILES`).
 
 **Implemented in:** `video.rec_to_video_time`, `video.container_fps`, `video.mp4_info`,
-`video.check_frame_counts`, `video.add_video_columns`; run by `scripts/run_drop_events.py`.
+`video.check_frame_counts`, `video.add_video_columns`; run by `scripts/thermistorTruth/run_drop_events.py`.
 
 ---
 
@@ -381,7 +381,7 @@ The task is to check that video and EMG lie on the same time axis (no offset or 
 
 ## 12. Export tools
 
-### 12.1 MP4 clips (`scripts/export_clips.py` → `ibl.clips.export_session_clips`)
+### 12.1 MP4 clips (`scripts/thermistorTruth/export_clips.py` → `ibl.clips.export_session_clips`)
 - **Shows.** One MP4 per event: the left-camera frame on top (grey) and four traces below with a moving
   cursor: LFP ch0 (1-15 Hz), thermistor (1-15 Hz), airflow (1-15 Hz) and EMG (30-300 Hz, notched) with its
   RMS in red and a dotted line at 2.5 × session median. The event is shaded (red ALL_THREE, orange other;
@@ -394,7 +394,7 @@ The task is to check that video and EMG lie on the same time axis (no offset or 
 - **Output.** `results/clips/<event_id>.mp4` (gitignored). Needs ffmpeg. Only events with video coverage.
 - **Filters.** Signals use the same band-passes and notch as the detector (`viewer._session_arrays`).
 
-### 12.2 Viewer chunks (`scripts/export_viewer_chunks.py` → `ibl.viewer.export_event_chunks`) and viewer
+### 12.2 Viewer chunks (`scripts/thermistorTruth/export_viewer_chunks.py` → `ibl.viewer.export_event_chunks`) and viewer
 - **What is precomputed and why.** The browser cannot load hours of 1000 Hz data, so only a window around
   each event is exported (never whole sessions). One JSON per event under
   `results/viewer_chunks/<session>/<event_id>.json`, plus `index.json` (`{"half": 8.0, "events": [...]}`;
@@ -446,11 +446,11 @@ measurements):
 
 ```
 uv run pytest                                                        # 8 unit tests
-uv run python scripts/run_drop_events.py [--sessions S ...]          # results/drop_events/{drop_events.csv, summary.json}
-uv run python scripts/export_viewer_chunks.py [--sessions S ...]     # results/viewer_chunks/ + viewer/video/ symlinks
-uv run python scripts/export_clips.py --session 2026-06-18_16-25-09_000 --limit 5 [--type ALL_THREE] [--emg 0|1]
+uv run python scripts/thermistorTruth/run_drop_events.py [--sessions S ...]          # results/drop_events/{drop_events.csv, summary.json}
+uv run python scripts/thermistorTruth/export_viewer_chunks.py [--sessions S ...]     # results/viewer_chunks/ + viewer/video/ symlinks
+uv run python scripts/thermistorTruth/export_clips.py --session 2026-06-18_16-25-09_000 --limit 5 [--type ALL_THREE] [--emg 0|1]
 uv run python viewer/serve.py [port]                                 # then open http://localhost:8000/viewer/index.html
-uv run marimo edit scripts/breathingPause.py                         # notebook with all justification plots
+uv run marimo edit scripts/thermistorTruth/breathingPause.py                         # notebook with all justification plots
 ```
 
 Order: `run_drop_events.py` first (it writes the CSV that the others read), then

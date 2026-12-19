@@ -16,7 +16,7 @@ def _():
     from scipy import fft, signal
 
     FS = 1000  # sampling rate (Hz) of every local signal
-    ROOT = Path(__file__).resolve().parents[1]
+    ROOT = Path(__file__).resolve().parents[2]
     DATA = ROOT / "data"
     RESULTS = ROOT / "results" / "agreement_sessions.csv"
     return DATA, FS, RESULTS, fft, json, mo, np, pd, plt, signal
@@ -32,7 +32,7 @@ def _(mo):
     bulb, channel 0 = most anterior) and **EKG**. If th, af and LFP all track the breathing
     rhythm, their *phases* should stay locked together.
 
-    **Pipeline** (this notebook mirrors `scripts/agreement.py`; read-only on `data/`):
+    **Pipeline** (this notebook mirrors `scripts/thermistorTruth/agreement.py`; read-only on `data/`):
 
     1. band-pass each signal to 1-15 Hz
     2. Hilbert transform → instantaneous phase
@@ -339,7 +339,7 @@ def _(mo):
     ## 3. All sessions
 
     The table below is read from `results/agreement_sessions.csv`, produced by
-    `python scripts/agreement.py` (slow: it processes every recording). The notebook does not
+    `python scripts/thermistorTruth/agreement.py` (slow: it processes every recording). The notebook does not
     recompute it, so it stays interactive.
     """)
     return
@@ -347,7 +347,7 @@ def _(mo):
 
 @app.cell
 def _(RESULTS, mo, pd):
-    mo.stop(not RESULTS.exists(), mo.md("`results/agreement_sessions.csv` not found: run `scripts/agreement.py` first."))
+    mo.stop(not RESULTS.exists(), mo.md("`results/agreement_sessions.csv` not found: run `scripts/thermistorTruth/agreement.py` first."))
     df = pd.read_csv(RESULTS)
     pairs = ["th_af", "th_lfp", "af_lfp"]
     # Re-derive the prediction flags from the raw columns (same logic as agreement.py)
@@ -421,7 +421,7 @@ def _(df, mo):
         ])
     else:
         _fair = mo.callout(mo.md("`frac_th_lfp` / `frac_af_lfp` are not in the CSV yet: "
-                                 "re-run `uv run python scripts/agreement.py` to add the fair test."),
+                                 "re-run `uv run python scripts/thermistorTruth/agreement.py` to add the fair test."),
                            kind="warn")
     mo.vstack([
         mo.md(f"""

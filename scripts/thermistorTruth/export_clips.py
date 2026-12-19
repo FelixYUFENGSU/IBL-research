@@ -1,6 +1,6 @@
 """Render MP4 clips (video + traces with cursor) into results/clips/ to share examples.
 
-Usage: uv run python scripts/export_clips.py --session 2026-06-18_16-25-09_000 [--type ALL_THREE] [--emg 0|1] [--limit 5]
+Usage: uv run python scripts/thermistorTruth/export_clips.py --session 2026-06-18_16-25-09_000 [--type ALL_THREE] [--emg 0|1] [--limit 5]
 """
 import argparse
 

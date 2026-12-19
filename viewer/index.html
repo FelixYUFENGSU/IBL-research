@@ -221,7 +221,7 @@ function frame(now) {
   try {
     const idx = await (await fetch(CHUNKS + "index.json")).json();
     events = idx.events;
-  } catch (e) { $("title").textContent = "could not load results/viewer_chunks/index.json: run scripts/export_viewer_chunks.py and serve from the repo root"; return; }
+  } catch (e) { $("title").textContent = "could not load results/viewer_chunks/index.json: run scripts/thermistorTruth/export_viewer_chunks.py and serve from the repo root"; return; }
   const sess = [...new Set(events.map(e => e.session))];
   $("fSession").innerHTML = `<option value="">all (${sess.length})</option>` + sess.map(s => `<option>${s}</option>`).join("");
   applyFilters();

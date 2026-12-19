@@ -15,9 +15,9 @@ Structure:  analyze_session() -> (D, R)   all computation: arrays D for plotting
             run_session()                  analyze, then render every entry of PLOTS
 
 Usage (from repo root):
-  uv run python scripts/m1Session.py                          # all sessions
-  uv run python scripts/m1Session.py --sessions 2026-06-18_16-25-09_000 --workers 1
-  uv run python scripts/m1Session.py --max-seconds 600        # smoke test
+  uv run python scripts/thermistorTruth/m1Session.py                          # all sessions
+  uv run python scripts/thermistorTruth/m1Session.py --sessions 2026-06-18_16-25-09_000 --workers 1
+  uv run python scripts/thermistorTruth/m1Session.py --max-seconds 600        # smoke test
 Output: results/m1Session/<session>/{summary.json, 12 *.png}, results/m1Session/across_sessions.png
 """
 import os

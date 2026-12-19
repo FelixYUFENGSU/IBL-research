@@ -1,0 +1,11 @@
+mouse,session,duration_s,duration_h,pct_pause,n_pauses,pauses_per_h,n_airflow_flat_only,pct_pauses_lfp_drop,pct_pauses_bad_airflow_pm1s,pct_pauses_airflow_spike_pm1s,pct_target_conf,pct_target_conf_1s,emg_col0_derivation,missing_thermistor,pct_ok_thermistor,missing_airflow,pct_ok_airflow,missing_lfp,pct_ok_lfp
+M1,2026-06-18_16-25-09_000,397.7,0.11,1.64,10,90.5,0,90.0,80.0,30.0,84.9,85.7,CH19 (monopolar),False,99.7,False,96.2,False,99.4
+M1,2026-06-18_16-25-09_001,7320.9,2.03,2.34,217,106.7,9,30.4,86.2,11.1,83.1,87.2,CH19 (monopolar),False,99.6,False,96.3,False,99.5
+M1,2026-07-09_14-23-53_002,10452.6,2.9,3.51,429,147.8,9,43.4,79.0,18.9,82.7,86.5,CH19 (monopolar),False,98.7,False,94.5,False,96.9
+M1,2026-07-21_11-48-31_000,11016.6,3.06,4.19,537,175.5,7,36.9,89.4,20.5,84.4,86.7,CH19 (monopolar),False,98.5,False,92.8,False,98.4
+M2,2026-06-26_13-50-42_000,12736.6,3.54,3.35,503,142.2,2,,75.1,14.3,85.0,88.4,CH19 − CH20 (re-referenced),False,99.0,False,96.3,True,0.0
+M3,2026-07-22_15-13-00_000,9355.4,2.6,4.66,488,187.8,33,10.0,89.5,15.0,77.7,81.0,CH19 (monopolar),False,98.7,False,92.8,False,99.8
+M4,2026-07-15_13-12-49_000,10449.6,2.9,1.14,161,55.5,20,11.8,73.9,5.6,76.3,82.5,"CH19 = reference channel, preserved as recorded",False,99.8,False,98.1,False,97.0
+M4,2026-07-16_12-13-12_002,4937.1,1.37,1.62,96,70.0,8,39.6,86.5,11.5,90.7,92.7,CH19 (monopolar),False,99.0,False,97.8,False,99.7
+M5,2026-07-23_10-39-38_001,7470.8,2.08,6.46,535,257.8,36,3.4,92.3,32.0,83.0,81.3,CH19 (monopolar),False,94.9,False,88.9,False,99.9
+M6,2026-08-05_16-44-36_000,3476.8,0.97,1.37,68,70.4,12,16.2,79.4,17.6,57.4,67.3,CH19 (monopolar),False,99.4,False,95.9,False,99.8

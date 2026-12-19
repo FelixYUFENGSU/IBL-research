@@ -72,7 +72,7 @@ def _():
     from scipy import signal
 
     FS = 1000  # sampling rate (Hz), identical for all sensors
-    ROOT = Path(__file__).resolve().parents[1]
+    ROOT = Path(__file__).resolve().parents[2]
     DATA = ROOT / "data"
     OUT = ROOT / "results" / "breathing_rate"  # the only place this notebook writes
 

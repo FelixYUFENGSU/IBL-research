@@ -17,7 +17,7 @@ import pandas as pd
 from scipy import fft, signal
 
 FS = 1000
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data"
 
 

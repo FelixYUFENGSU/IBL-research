@@ -1,6 +1,6 @@
 """Detect signal drops in every session and write results/drop_events/{drop_events.csv, summary.json}.
 
-Usage (repo root):  uv run python scripts/run_drop_events.py [--sessions S1 S2 ...]
+Usage (repo root):  uv run python scripts/thermistorTruth/run_drop_events.py [--sessions S1 S2 ...]
 Read-only on data/ and videos. Video columns are filled only for sessions whose video frame count equals
 len(cam_t); a mismatch stops the run.
 """

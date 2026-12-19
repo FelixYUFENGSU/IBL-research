@@ -12,7 +12,7 @@ This creates `.venv` with everything the notebooks and scripts need (numpy, scip
 ## Running a notebook in VS Code
 
 1. Open VS Code -> File -> Open Folder -> `IBL`.
-2. Open a notebook under `scripts/` (e.g. `scripts/PipelineStruct.ipynb`).
+2. Open a notebook under `scripts/thermistorTruth/` (e.g. `scripts/thermistorTruth/PipelineStruct_marimo.py`).
 3. Top right, click **Select Kernel** -> **Python Environments** -> `.venv`.
 4. Press Shift+Enter to run each cell.
 
@@ -22,7 +22,7 @@ This creates `.venv` with everything the notebooks and scripts need (numpy, scip
 IBL/
   pyproject.toml, uv.lock   Python environment (uv)
   src/ibl/                  reusable Python modules
-  scripts/                  notebooks and standalone scripts
+  scripts/thermistorTruth/ notebooks and standalone scripts
   data/                     raw session data (not synced to source control)
     M1/<session>/alf/       processed, analysis-ready signals (.npy)
     M1/<session>/metadata/  session_info.json per session

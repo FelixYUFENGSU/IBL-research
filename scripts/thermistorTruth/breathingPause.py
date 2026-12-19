@@ -1058,7 +1058,7 @@ def _(mo):
     mo.md(r"""
     ## 13. All four sessions
 
-    `scripts/run_drop_events.py` runs the same detector (same parameters, no per-session tuning) on every session and writes `results/drop_events/drop_events.csv` and `summary.json`. The table below reads that file. One row per session, class and EMG flag: number of events and median duration.
+    `scripts/thermistorTruth/run_drop_events.py` runs the same detector (same parameters, no per-session tuning) on every session and writes `results/drop_events/drop_events.csv` and `summary.json`. The table below reads that file. One row per session, class and EMG flag: number of events and median duration.
 
     **Things to expect.** The long sessions have far more events simply because they are 30 times longer. SINGLE events are the most common and the shortest (a single sensor wobbling); ALL_THREE events are the longest. Events with an EMG burst are a small minority.
     """)
@@ -1126,7 +1126,7 @@ def _(mo):
 
     - **Session 2026-06-18_16-25-09_001 has no video** among the files provided (nothing with 436,897 frames). Its events have frame numbers but no `video_file`, and the viewer shows them in signals-only mode.
     - **The 95.5 s validation check fails** as explained in section 12 (no drop event exists there); this needs your decision.
-    - **MP4 clips** (video on top, traces with a moving cursor below) are available now that ffmpeg is installed: `uv run python scripts/export_clips.py --session <id> [--type ALL_THREE] [--emg 0|1] [--limit N]` writes them to `results/clips/` (gitignored). Two example clips of the development session are there already.
+    - **MP4 clips** (video on top, traces with a moving cursor below) are available now that ffmpeg is installed: `uv run python scripts/thermistorTruth/export_clips.py --session <id> [--type ALL_THREE] [--emg 0|1] [--limit N]` writes them to `results/clips/` (gitignored). Two example clips of the development session are there already.
     - **Viewer:** `uv run python viewer/serve.py`, then open `http://localhost:8000/viewer/index.html` (the server is needed because the browser must seek in multi-GB files with HTTP Range requests, which `python -m http.server` does not support).
     """)
     return

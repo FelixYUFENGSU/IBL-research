@@ -1,0 +1,10 @@
+target,recording,n_samples,excluded: target sensor missing (%),excluded: target quality bad (%),excluded: in a pause (%),excluded: no source usable (%),"scored, no trust map (%)",scored with target_conf 5 s (%),scored with target_conf_1s (%)
+thermistor,ALL,1282800,0.0,1.1,3.1,0.0,95.8,67.9,73.1
+thermistor,M3/2026-07-22_15-13-00_000,935200,0.0,1.3,3.8,0.0,94.9,72.5,75.9
+thermistor,M6/2026-08-05_16-44-36_000,347600,0.0,0.6,1.2,0.1,98.1,55.6,65.4
+airflow,ALL,1282800,0.0,6.3,1.5,0.0,92.1,,
+airflow,M3/2026-07-22_15-13-00_000,935200,0.0,7.2,1.8,0.0,91.0,,
+airflow,M6/2026-08-05_16-44-36_000,347600,0.0,4.1,0.8,0.0,95.2,,
+lfp,ALL,1282800,0.0,0.2,3.7,0.1,96.0,,
+lfp,M3/2026-07-22_15-13-00_000,935200,0.0,0.2,4.5,0.1,95.2,,
+lfp,M6/2026-08-05_16-44-36_000,347600,0.0,0.2,1.3,0.1,98.4,,
